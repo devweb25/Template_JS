@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <!-- Render All Elements Normally -->
+    <link rel="stylesheet" href="css/normalize.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap">
+    <!-- Font Awsone Library -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- Main Template CSS File -->
+    <link rel="stylesheet" href="css/style.css">
+    <title>Special Design</title>
+</head>
+<body>
+    <!-- Start Settings Box -->
+     <div class="settings-box">
+        <div class="toggle-settings">
+            <i class="fa fa-gear"></i>            
+        </div>
+        <div class="settings-container">
+            <div class="option-box">
+                <h4 class="color">Colors</h4>
+                <ul class="colors-list">
+                    <li class="active" data-color="#4CAF50"></li>
+                    <li data-color="#00cec8"></li>
+                    <li data-color="#ffb5c0"></li>
+                    <li data-color="#9966CC"></li>
+                    <li data-color="#FF7518"></li>
+                    <li data-color="#0F52BA"></li>
+                </ul>
+            </div>
+            <div class="option-box">
+                <h4>Random Backgrounds</h4>
+                <div class="random-backgrounds">
+                    <span class="yes active" dataBackground="yes">Yes</span>
+                    <span class="no" dataBackground="no">No</span>
+                </div>
+            </div>
+            <div class="option-box">
+                <h4>Show Bullets</h4>
+                <div class="bullet-option">
+                    <span class="yes active" dataDisplay="yes">Yes</span>
+                    <span class="no" dataDisplay="no">No</span>
+                </div>
+            </div>
+            <button class="reset-option">Reset Options</button>
+        </div>
+     </div>
+    <!-- End Settings Box -->
+
+    <!-- Start Navigation Bullets -->
+         <div class="nav-bullets">
+            <div class="bullet" data-section="about-us">
+                <div class="tooltip">About Us</div>
+            </div>
+            <div class="bullet" Data-section="our-skills">
+                <div class="tooltip">Our Skills</div>
+            </div>
+            <div class="bullet" data-section="gallery">
+                <div class="tooltip">Gallery</div>
+            </div>
+            <div class="bullet" data-section="timeline">
+                <div class="tooltip ">Timeline</div>
+            </div>
+            <div class="bullet" data-section="feature">
+                <div class="tooltip ">Features</div>
+            </div>
+            <div class="bullet" data-section="testimonial">
+                <div class="tooltip ">Testimomials</div>
+            </div>           
+         </div>
+    <!-- End Navigation Bullets -->
+
+    <!-- Start Landing Page  -->
+     <div class="landing-page">
+        <div class="overlay"></div>
+        <div class="header-area">
+            <div class="container">
+                <div class="logo">Special Design</div>
+                <div class="toggle-menu"><i class="fas fa-bars"></i></div>
+                <ul class="links">
+                    
+                    <li><a class="active" href="#" data-section="about-us">About</a></li>
+                    <li><a href="#" data-section="our-skills">Skills</a></li>
+                    <li><a href="#" data-section="gallery">Gallery</a></li>
+                    <li><a href="#" data-section="timeline">Timeline</a></li>
+                    <li><a href="#" data-section="feature">Features</a></li>
+                    <li><a href="#" data-section="testimonial">Testimonials</a></li>
+                </ul>
+            </div>
+        </div>            
+        <div class="introduction-text">
+            <h1>Agence <span>Developpement Web</span> Algerie</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste sequi impedit excepturi eos, autem optio architecto quam. Aperiam et magnam, id, sit unde eos ipsa</p>
+        </div>
+     </div>
+     <!-- End Landing Page  -->
+
+     <!-- Start About Us -->
+      <div class="about-us">
+        <div class="container">
+            <div class="info-box">
+                <h2>About Us</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eveniet quidem tenetur alias magni explicabo assumenda ea ipsa, unde suscipit totam distinctio sequi odio in dolore? Aliquam ratione explicabo voluptate dolor.</p>
+            </div>
+            <div class="image-box">
+                <img src="imgs/about-us1.png" alt="">
+            </div>
+        </div>
+      </div>
+      <!-- End About Us -->
+
+      <!-- Start Our Skills -->
+        <div class="our-skills">
+            <div class="container">
+                <h2 class="special-heading">Our Skills</h2>
+                <div class="skill-box">
+                    <div class="skill-name">HTML</div>
+                    <div class="skill-progress">
+                        <span data-progress="90%"></span>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <div class="skill-name">CSS</div>
+                    <div class="skill-progress">
+                        <span data-progress="85%"></span>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <div class="skill-name">Java Script</div>
+                    <div class="skill-progress">
+                        <span data-progress="95%"></span>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <div class="skill-name">Python</div>
+                    <div class="skill-progress">
+                        <span data-progress="55%"></span>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <div class="skill-name">PHP</div>
+                    <div class="skill-progress">
+                        <span data-progress="80%"></span>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <div class="skill-name">MySQL</div>
+                    <div class="skill-progress">
+                        <span data-progress="50%"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+      <!-- Start Our Skills -->
+
+      <!-- Start Gallery -->
+        <div class="gallery">
+            <div class="container">
+                <h2 class="special-heading">Our Gallery</h2>
+                <div class="gallery-box">
+                    <img src="imgs/gallerry1.jpg" alt="Image One">
+                    <img src="imgs/gallery2.jpg" alt="Image Two">
+                    <img src="imgs/gallery3.jpg" alt="Image Three">
+                    <img src="imgs/gallery4.jpg" alt="Image Four">
+                    <img src="imgs/gallery5.jpg" alt="Image Five">                    
+                    <img src="imgs/gallery6.png" alt="">
+                    <img src="imgs/gallery7.jpg" alt="">
+                    <img src="imgs/gallery8.jpg" alt="">
+                    <img src="imgs/gallery9.jpg" alt="">
+                    <img src="/imgs/gallery10.jpg" alt="">
+                </div>
+            </div>
+        </div>
+      <!-- Start Gallery -->
+
+      <!-- Start TimeLine -->
+       <div class="timeline">
+           <div class="container">
+                <div class="timeline-content">
+                    <div class="year">2018</div>
+                    <div class="left">
+                        <div class="content">
+                            <h3>Testing Heading</h3>
+                            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Obcaecati itaque ab quis minima quae autem error laudantium illo labore, dicta inventore quas asperiores voluptates corrupti cupiditate illum rerum? Mollitia, distinctio?</p>
+                        </div>
+                    </div>
+                    <div class="clearfix"></div>
+                    <div class="right">
+                        <div class="content">
+                            <h3>Testing Heading</h3>
+                            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Obcaecati itaque ab quis minima quae autem error laudantium illo labore, dicta inventore quas asperiores voluptates corrupti cupiditate illum rerum? Mollitia, distinctio?</p>
+                        </div>
+                    </div>
+                    <div class="clearfix"></div>
+                    <div class="year">2016</div>
+                    <div class="left">
+                        <div class="content">
+                            <h3>Testing Heading</h3>
+                            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Obcaecati itaque ab quis minima quae autem error laudantium illo labore, dicta inventore quas asperiores voluptates corrupti cupiditate illum rerum? Mollitia, distinctio?</p>
+                        </div>
+                    </div>
+                    <div class="clearfix"></div>
+                    <div class="left">
+                        <div class="content">
+                            <h3>Testing Heading</h3>
+                            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Obcaecati itaque ab quis minima quae autem error laudantium illo labore, dicta inventore quas asperiores voluptates corrupti cupiditate illum rerum? Mollitia, distinctio?</p>
+                        </div>
+                    </div>
+                    <div class="clearfix"></div>
+                    <div class="year">2016</div>
+                    <div class="right">
+                        <div class="content">
+                            <h3>Testing Heading</h3>
+                            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Obcaecati itaque ab quis minima quae autem error laudantium illo labore, dicta inventore quas asperiores voluptates corrupti cupiditate illum rerum? Mollitia, distinctio?</p>
+                        </div>
+                    </div>
+                    <div class="clearfix"></div>
+                    <div class="left">
+                        <div class="content">
+                            <h3>Testing Heading</h3>
+                            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Obcaecati itaque ab quis minima quae autem error laudantium illo labore, dicta inventore quas asperiores voluptates corrupti cupiditate illum rerum? Mollitia, distinctio?</p>
+                        </div>
+                    </div>
+                </div>
+           </div>
+       </div>
+       <!-- End TimeLine -->
+
+        <!-- Start Our Features -->
+         <div class="our-features">
+            <div class="container">
+                <h2 class="special-heading">Our Features</h2>
+                <div class="features-content">
+                    <div class="feature-box">
+                        <img src="imgs/Icon_01.png" alt="Icone One">
+                        <div class="feature-content">
+                            <h4>Developement</h4>
+                            <p>We are professional marketeers, we will do anything you imagine in no time.</p>
+                        </div>
+                    </div>
+                    <div class="feature-box">
+                        <img src="imgs/Icon_02.png" alt="Icone One">
+                        <div class="feature-content">
+                            <h4>Marketing</h4>
+                            <p>We are professional marketeers, we will do anything you imagine in no time.</p>
+                        </div>
+                    </div>
+                    <div class="feature-box">
+                        <img src="imgs/Icon_03.png" alt="Icone One">
+                        <div class="feature-content">
+                            <h4>Hosting</h4>
+                            <p>We are professional marketeers, we will do anything you imagine in no time.</p>
+                        </div>
+                    </div>
+                    <div class="feature-box">
+                        <img src="imgs/Icon_04.png" alt="Icone One">
+                        <div class="feature-content">
+                            <h4>Mobile Develope</h4>
+                            <p>We are professional marketeers, we will do anything you imagine in no time.</p>
+                        </div>
+                    </div>
+                    <div class="feature-box">
+                        <img src="imgs/Icon_05.png" alt="Icone One">
+                        <div class="feature-content">
+                            <h4>Cloud and Servers</h4>
+                            <p>We are professional marketeers, we will do anything you imagine in no time.</p>
+                        </div>
+                    </div>
+                    <div class="feature-box">
+                        <img src="imgs/Icon_06.png" alt="Icone One">
+                        <div class="feature-content">
+                            <h4>Seo</h4>
+                            <p>We are professional marketeers, we will do anything you imagine in no time.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+         </div>
+         <!-- End Our Features -->
+
+        <!-- Start Testimonials -->
+         <div class="testimonials">
+            <div class="container">
+                <h2>Testimomials</h2>
+                <div class="testimonials-content">
+                    <div class="ts-box">
+                        <p>Iam very happy with the product its amazing and i recieve it very fast and the price was amazing.</p>
+                        <div class="perso-info">
+                            <img src="imgs/Icon_01.png" alt="">
+                            <div class="info">
+                                <h4>Khadidja</h4>
+                                <p>CEO At Company</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="ts-box">
+                        <p>Iam very happy with the product its amazing and i recieve it very fast and the price was amazing.</p>
+                        <div class="perso-info">
+                            <img src="imgs/Icon_02.png" alt="">
+                            <div class="info">
+                                <h4>Khadidja</h4>
+                                <p>CEO At Company</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="ts-box">
+                        <p>Iam very happy with the product its amazing and i recieve it very fast and the price was amazing.</p>
+                        <div class="perso-info">
+                            <img src="imgs/Icon_03.png" alt="">
+                            <div class="info">
+                                <h4>Khadidja</h4>
+                                <p>CEO At Company</p>
+                            </div>                            
+                        </div>
+                    </div>
+                </div>                
+            </div>
+         </div>
+        <!-- End Testimonials -->
+
+        <!-- Start Contact Us -->
+         <div class="contact-us">
+            <div class="overlay"></div>
+            <div class="container">
+                <h2 class="special-heading"> Contact Us</h2>
+                <form action="">
+                    <div class="left">
+                        <input type="text" placeholder="Your Name" name="username">
+                        <input type="text" placeholder="Your Phone" name="phone">
+                        <input type="email" placeholder="Your Email" name="email">
+                        <input type="text" placeholder="Subject" name="subject">
+                    </div>
+                    <div class="right">
+                        <textarea name="message" placeholder="Your Message"></textarea>
+                        <input type="submit" value="Send">
+                    </div>
+                </form>
+
+            </div>
+         </div>
+         <!-- End Contact Us -->
+
+         <!-- Start Footer -->
+          <div class="footer">Created With Love By Khadidja Tayebi</div>
+        <!-- End Footer -->
+    <script src="js/master.js"></script>
+</body>
+</html>
